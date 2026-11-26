@@ -1527,6 +1527,11 @@ button:focus-visible { outline: 2px solid var(--border-focus); outline-offset: 2
   pointer-events: none;
   z-index: 40;
 }
+.app-version a {
+  color: inherit;
+  pointer-events: auto;
+  text-decoration: underline;
+}
 
 /* ── SELECT STUDENT NAME ────────────────────────────────────────────────── */
 .select-student-name {
