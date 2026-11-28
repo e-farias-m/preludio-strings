@@ -157,7 +157,7 @@ function applyTheme(theme) {
   if (typeof document !== 'undefined' && document.documentElement) {
     document.documentElement.setAttribute('data-theme', theme);
     const meta = document.querySelector && document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'light' ? '#F5F4FB' : '#0E0D1C');
+    if (meta) meta.setAttribute('content', theme === 'light' ? '#F5F1EB' : '#0E0D1C');
   }
   const fixed = document.getElementById && document.getElementById('app-logo-fixed');
   if (fixed) fixed.src = logoSrc();
@@ -1315,7 +1315,7 @@ function showTranslationEditor() {
         <button class="btn-icon" data-action="close-translation-editor" style="background:none;border:none;cursor:pointer;font-size:24px;">✕</button>
       </div>
       <p style="font-size:13px;color:var(--text-muted);margin-bottom:12px;">One translation per line: English = Translated. Leave empty to use default.</p>
-      <textarea id="translation-editor-textarea" style="width:100%;min-height:300px;font-family:monospace;font-size:12px;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text);"></textarea>
+      <textarea id="translation-editor-textarea" style="width:100%;min-height:300px;font-family:monospace;font-size:12px;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--bg-surface);color:var(--text-primary);"></textarea>
       <div style="display:flex;gap:8px;margin-top:12px;justify-content:flex-end;">
         <button class="btn btn-secondary" data-action="clear-translations">Reset</button>
         <button class="btn btn-primary" data-action="save-translations">Save</button>
@@ -1621,7 +1621,7 @@ function renderSelectScreen() {
       ${instrumentArea}
       ${badgesHtml}
       ${reportHtml}
-      <div class="version-badge" data-action="show-analytics" style="cursor:pointer">v2.0.0</div>
+      <div class="version-badge" data-action="show-analytics" style="cursor:pointer">v2.1.0</div>
     </div>`;
 }
 
@@ -1857,7 +1857,7 @@ function renderMapScreen() {
         ${connector}
         <div class="map-node ${stateCls}" data-action="open-imported-song" data-imported-index="${i}">${inner}</div>
         <div class="map-node-label">${escapeHtml(noteDisplayName(t(s.noteName)))}</div>
-        <button class="btn-icon" data-action="delete-imported-song" data-imported-index="${i}" title="Delete imported song" style="background:none;border:none;cursor:pointer;font-size:12px;color:var(--text-danger);margin-top:2px">✕ Delete</button>
+        <button class="btn-icon" data-action="delete-imported-song" data-imported-index="${i}" title="Delete imported song" style="background:none;border:none;cursor:pointer;font-size:12px;color:var(--error);margin-top:2px">✕ Delete</button>
       </div>`;
   }).join('');
 
@@ -3134,7 +3134,7 @@ function renderCompletePhase(inst, lesson) {
       return `
         <div class="review-note-row">
           <span class="review-note-name">${noteDisplayName(note.noteName)}</span>
-          <span class="review-note-badge" style="background:${color}22;color:${color}">${getMasteryLabel(level)}</span>
+          <span class="review-note-badge" style="background:color-mix(in srgb, ${color} 18%, transparent);color:${color}">${getMasteryLabel(level)}</span>
         </div>`;
     }).join('');
 
@@ -3165,7 +3165,7 @@ function renderCompletePhase(inst, lesson) {
 
   // Mastery is tracked per note, so it is meaningless for a song (whose id is
   // not a note) — only show the badge for regular note lessons.
-  const masteryBadge = isSong ? '' : `<div style="margin-top:8px;padding:6px 14px;border-radius:20px;background:${masteryColor}22;color:${masteryColor};font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em">${getMasteryLabel(masteryLevel)} — ${mastery} ${t('correct')}</div>`;
+  const masteryBadge = isSong ? '' : `<div style="margin-top:8px;padding:6px 14px;border-radius:20px;background:color-mix(in srgb, ${masteryColor} 18%, transparent);color:${masteryColor};font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em">${getMasteryLabel(masteryLevel)} — ${mastery} ${t('correct')}</div>`;
 
   return `
     <div class="complete-layout">

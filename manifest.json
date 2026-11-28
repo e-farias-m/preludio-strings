@@ -5,8 +5,8 @@
   "start_url": "./",
   "display": "standalone",
   "orientation": "any",
-  "theme_color": "#0E0D1C",
-  "background_color": "#0E0D1C",
+  "theme_color": "#6A43C3",
+  "background_color": "#F5F1EB",
   "apple-mobile-web-app-name": "Preludio Strings",
   "icons": [
     {

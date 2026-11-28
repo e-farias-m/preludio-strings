@@ -1,4 +1,4 @@
-const CACHE = 'preludio-strings-v37';
+const CACHE = 'preludio-strings-v38';
 const FILES = [
   './',
   './index.html',
