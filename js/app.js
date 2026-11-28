@@ -1621,7 +1621,7 @@ function renderSelectScreen() {
       ${instrumentArea}
       ${badgesHtml}
       ${reportHtml}
-      <div class="version-badge" data-action="show-analytics" style="cursor:pointer">v2.2.1</div>
+      <div class="version-badge" data-action="show-analytics" style="cursor:pointer">v2.2.2</div>
     </div>`;
 }
 

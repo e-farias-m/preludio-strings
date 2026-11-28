@@ -3,6 +3,8 @@ const FILES = [
   './',
   './index.html',
   './manifest.json',
+  './LICENSE',
+  './THIRD_PARTY_NOTICES.md',
   './icon.svg',
   './favicon.ico',
   './favicon-32.png',

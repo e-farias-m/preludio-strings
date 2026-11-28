@@ -215,37 +215,6 @@ var FR_PATTERNS = [
   [/^Sounds as concert (.+) \((.+) instrument\)\.$/, (m, note, key) =>
     'Sonne comme un ' + note + ' de concert (instrument en ' + t(key) + ').'],
 ];
-var FR_PATTERNS = [
-  [/(\d+) (mastered|practiced|learning)$/, (m, n, word) =>
-    n + ' ' + ({ mastered: 'maîtrisées', practiced: 'pratiquées', learning: 'en apprentissage' }[word] || word)],
-  [/(\d+) of (\d+) notes learned$/, (m, a, b) => a + ' sur ' + b + ' notes apprises'],
-  [/(\d+)\/(\d+) notes · (\d+)\/(\d+) songs$/, (m, a, b, c, d) =>
-    a + '/' + b + ' notes · ' + c + '/' + d + ' chansons'],
-  [/(\d+) min to reach your (\d+)-minute goal$/, (m, a, b) =>
-    'Il manque ' + a + ' min pour atteindre votre objectif de ' + b + ' min'],
-  [/^Badges · (\d+)\/(\d+)$/, (m, a, b) => 'Badges · ' + a + '/' + b],
-  [/^Lv (\d+)$/, (m, n) => 'Niv ' + n],
-  [/^Note (\d+) of (\d+)$/, (m, a, b) => 'Note ' + a + ' sur ' + b],
-  [/^Question (\d+) of (\d+)$/, (m, a, b) => 'Question ' + a + ' sur ' + b],
-  [/^✓ Goal met — (\d+) of (\d+) min!$/, (m, a, b) => '✓ Objectif atteint — ' + a + ' sur ' + b + ' min!'],
-  [/(\d+)\/(\d+) correct( — golden ear!)?$/, (m, a, b, golden) =>
-    a + '/' + b + ' correctes' + (golden ? " — oreille d'or!" : '')],
-  [/^Fingering chart · (.+)$/, (m, inst) => 'Doigtés · ' + t(inst)],
-  [/^First sound · (.+)$/, (m, inst) => 'Premier son · ' + t(inst)],
-  [/^Practice · (.+)$/, (m, inst) => 'Pratique · ' + t(inst)],
-  [/^Switch to (dark|light) theme$/, (m, mode) =>
-    'Passer au thème ' + (mode === 'dark' ? 'sombre' : 'clair')],
-  [/^← Back to (.+)$/, (m, inst) => '← Retour à ' + t(inst)],
-  [/^Review (.+)$/, (m, what) => 'Révision ' + what],
-  [/^Play (.+)$/, (m, what) => 'Jouer ' + t(what)],
-  [/^Finger gym sprint$/, () => 'Sprint gymnastique des doigts'],
-  [/^Sight-reading sprint$/, () => 'Sprint de lecture à vue'],
-  [/^Ready, (.+)\?$/, (m, name) => 'Prêt, ' + name + '?'],
-  [/^Best: (\d+) names · (\d+) fingerings$/, (m, a, b) =>
-    'Meilleur: ' + a + ' noms · ' + b + ' doigtés'],
-  [/^Sounds as concert (.+) \((.+) instrument\)\.$/, (m, note, key) =>
-    'Sonne comme un ' + note + ' de concert (instrument en ' + t(key) + ').'],
-];
 
 // Translate the visible text of a rendered screen. The markup is already
 // built at this point, so the text nodes are complete strings: each one is

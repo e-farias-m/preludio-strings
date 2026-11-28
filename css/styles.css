@@ -1,5 +1,6 @@
 /* ── DESIGN TOKENS ──────────────────────────────────────────────────────── */
 :root {
+  color-scheme: dark;
   /* Surfaces */
   --bg-deep:      #0E0D1C;
   --bg-surface:   #161530;
@@ -60,6 +61,7 @@
 
 /* ── LIGHT THEME ────────────────────────────────────────────────────────── */
 [data-theme="light"] {
+  color-scheme: light;
   --bg-deep:      #F5F1EB;
   --bg-surface:   #FFFDF9;
   --bg-elevated:  #FFFFFF;
@@ -1305,7 +1307,7 @@ button:focus-visible { outline: 2px solid var(--border-focus); outline-offset: 2
 }
 
 @media (min-width: 1024px) {
-  .instrument-grid { grid-template-columns: repeat(4, 1fr); max-width: 800px; margin: 0 auto; }
+  .instrument-grid { grid-template-columns: repeat(4, 1fr); }
   .select-hero { padding: 60px 24px 36px; }
   .map-body { padding: 40px 24px 80px; }
 }
@@ -2721,4 +2723,26 @@ main#app:focus { outline: none; }
     transition-duration: .01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+
+/* ── SHARED COMPONENT GEOMETRY ─────────────────────────────────────────── */
+.btn { border-radius: 12px; padding: 12px 18px; font-size: 14px; }
+.btn:disabled { opacity: .45; }
+.btn-primary:hover {
+  background: color-mix(in srgb, var(--accent-warm) 86%, #000);
+  box-shadow: none; transform: none;
+}
+.toast { max-width: calc(100vw - 32px); white-space: normal; border-radius: 99px; bottom: 90px; }
+.reference-content { max-width: 480px; }
+.reference-overlay { background: rgba(20,26,36,.55); }
+.app-header { position: static; border-bottom: 0; margin-bottom: 16px; }
+.lesson-body { padding-bottom: 24px; }
+.action-bar {
+  position: static; left: auto; right: auto; bottom: auto;
+  transform: none; max-width: 470px; margin: 0 auto; padding: 18px 0 0;
+}
+.app-version {
+  position: static; transform: none;
+  width: 100%; max-width: 640px; padding: 12px 18px 4px;
 }
