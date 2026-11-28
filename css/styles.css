@@ -2666,3 +2666,38 @@ button:focus-visible { outline: 2px solid var(--border-focus); outline-offset: 2
   z-index: 40;
   display: none;
 }
+
+
+/* ── SINGLE ALIGNED CONTENT COLUMN ──────────────────────────────────────── */
+/* Matches Preludio Ukulele: one centred 640px shell; screens and fixed
+   bars share its edges instead of inventing their own gutters. */
+#app { max-width: 640px; margin: 0 auto; padding: 18px; }
+#app .app-header,
+#app .select-hero,
+#app .select-hero-settings,
+#app .instrument-grid,
+#app .focus-instrument,
+#app .map-body,
+#app .lesson-body,
+#app .settings-header,
+#app .settings-body,
+#app .complete-layout,
+#app .tutorial-body,
+#app .streak-bar,
+#app .badges-shelf,
+#app .game-screen,
+#app .game-intro,
+#app .analytics-screen,
+#app .divider { padding-left: 0; padding-right: 0; }
+#app .divider { margin-left: 0; margin-right: 0; }
+.action-bar,
+.app-version {
+  left: 50%; right: auto;
+  transform: translateX(-50%);
+  width: 100%; max-width: 640px;
+  padding-left: 18px; padding-right: 18px;
+}
+@media (max-width: 420px) {
+  #app { padding: 12px; }
+  .action-bar, .app-version { padding-left: 12px; padding-right: 12px; }
+}
