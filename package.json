@@ -1,11 +1,11 @@
 {
   "name": "preludio-strings",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "private": true,
   "type": "commonjs",
   "description": "First notes on your string instrument \u2014 fingerings, notes, and your first sounds.",
   "scripts": {
-    "test": "node test-curriculum.js && node test-app.js && node test-graphics.js && node test-i18n.js && node test-i18n-ui.js",
+    "test": "node test-a11y.js && node test-curriculum.js && node test-app.js && node test-graphics.js && node test-i18n.js && node test-i18n-ui.js",
     "test:all": "node test-curriculum.js && node test-app.js && node test-graphics.js && node test-i18n.js && node test-i18n-ui.js"
   },
   "license": "SEE LICENSE IN LICENSE"

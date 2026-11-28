@@ -114,15 +114,22 @@ function tFill(template, vars) {
 }
 
 function getLang() { return LANG; }
+function applyLangAttr() {
+  if (typeof document !== 'undefined' && document.documentElement) {
+    document.documentElement.lang = LANG === 'pt' ? 'pt-BR' : (LANG === 'fr' ? 'fr-CA' : 'en');
+  }
+}
 function setLang(lang) {
   if (lang !== 'pt' && lang !== 'en' && lang !== 'fr') return;
   LANG = lang;
+  applyLangAttr();
   try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch (e) {}
   if (typeof render === 'function') render();
   applyI18nToDOM();
 }
 function initLang() {
   LANG = detectDefaultLang();
+  applyLangAttr();
 }
 
 // Apply translations to static DOM nodes tagged with data-i18n.
@@ -1340,3 +1347,9 @@ Object.assign(TRANSLATIONS.pt, {
 Object.assign(TRANSLATIONS.fr, {
   "Every note and song is a stop on your {name} map. Finish one step to unlock the next — a 🔒 just means the step before it is still waiting.": "Chaque note et chaque chanson est une étape de votre carte {name}. Terminez une étape pour débloquer la suivante — un 🔒 signifie juste que l’étape précédente attend encore.",
 });
+
+
+Object.assign(TRANSLATIONS.pt, { "Skip to content": "Ir para o conteúdo" });
+Object.assign(TRANSLATIONS.fr, { "Skip to content": "Aller au contenu" });
+
+Object.assign(TRANSLATIONS.pt, { "Close": "Fechar" });
