@@ -2746,3 +2746,83 @@ main#app:focus { outline: none; }
   position: static; transform: none;
   width: 100%; max-width: 640px; padding: 12px 18px 4px;
 }
+
+
+/* ── LESSON PATH AS FULL-WIDTH CARDS ────────────────────────────────────── */
+.map-path { max-width: none; align-items: stretch; gap: 8px; display: flex; flex-direction: column; }
+.map-node-wrap { width: 100%; position: static; }
+.map-connector { display: none; }
+.lesson-node {
+  display: flex; align-items: stretch; width: 100%;
+  border-radius: 14px; border: 1px solid var(--border);
+  background: var(--bg-card); overflow: hidden;
+}
+.lesson-node.done { border-color: var(--accent-warm); }
+.lesson-node.locked { opacity: .55; }
+.node-main {
+  flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px;
+  padding: 12px; border: 0; background: transparent; text-align: left; cursor: pointer;
+}
+.node-main:disabled { cursor: not-allowed; }
+.lesson-icon {
+  flex: 0 0 44px; height: 44px; border-radius: 13px;
+  background: var(--bg-highlight); color: var(--accent-warm);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px; font-weight: 800;
+}
+.node-copy { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.node-title { font-size: 15px; font-weight: 700; }
+.node-desc { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.node-status { flex: 0 0 auto; display: flex; align-items: center; color: var(--muted); }
+.node-go { font-size: 22px; color: var(--accent-warm); line-height: 1; }
+.node-reference {
+  flex: 0 0 44px; border: 0; border-left: 1px solid var(--border);
+  background: transparent; color: var(--muted); font-size: 16px; cursor: pointer;
+}
+.stars { letter-spacing: 1px; font-size: 13px; }
+
+
+/* ── FULL-WIDTH CARD LANGUAGE ──────────────────────────────────────────── */
+.first-sound-cta, .practice-banner, .digest-card, .plan-card,
+.focus-card, .student-card, .report-card, .weak-card, .badges-shelf {
+  width: 100%; max-width: none; margin-left: 0; margin-right: 0;
+}
+.first-sound-cta, .practice-banner { padding: 14px; border-radius: 16px; }
+.plan-card, .digest-card, .report-card, .weak-card { padding: 14px; border-radius: 14px; }
+.map-unit-label {
+  text-align: left; font-size: 17px; font-weight: 800;
+  letter-spacing: -.01em; text-transform: none; color: var(--text-primary);
+}
+
+
+/* ── LESSON / WIDGET PARITY ────────────────────────────────────────────── */
+.lesson-body { align-items: center; text-align: center; }
+.lesson-instruction, .note-name-big { font-size: 28px; font-weight: 800; }
+.note-description { font-size: 15px; max-width: 470px; }
+.present-diagram-wrap, .present-notation-wrap {
+  border: 0; background: transparent; padding: 0; border-radius: 0; max-width: 520px;
+}
+.note-prompt {
+  border-left: 3px solid var(--accent-warm); background: var(--bg-card);
+  border-radius: 14px; padding: 16px; max-width: 470px; text-align: left;
+}
+.quiz-options { grid-template-columns: repeat(2, 1fr); max-width: 470px; gap: 10px; }
+.quiz-option { border-radius: 12px; min-height: 0; padding: 15px 12px; font-size: 16px; font-weight: 800; }
+.quiz-feedback { background: transparent; padding: 0; }
+.complete-stars { font-size: 46px; letter-spacing: 7px; }
+.complete-title { font-size: 27px; font-weight: 800; }
+.complete-xp {
+  font-size: 13px; padding: 6px 12px; border-radius: 99px;
+  background: var(--bg-highlight); color: var(--accent-warm);
+}
+.tool-fab {
+  width: 52px; height: 52px; right: 16px; bottom: 16px;
+  border: 0; border-radius: 50%; background: var(--accent-warm); color: #fff;
+}
+.tool-panel { width: min(340px, calc(100vw - 32px)); }
+.tool-tab { border-radius: 9px; font-size: 12px; }
+.tool-step { width: 32px; height: 32px; }
+.metro-dot { width: 10px; height: 10px; }
+.tool-pill { font-size: 11px; }
+.reference-content { border-radius: 18px; padding: 16px; }
+.app-version { font-size: 11px; color: var(--muted); opacity: 1; }

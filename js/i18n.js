@@ -1322,3 +1322,7 @@ Object.assign(TRANSLATIONS.pt, { "Skip to content": "Ir para o conteúdo" });
 Object.assign(TRANSLATIONS.fr, { "Skip to content": "Aller au contenu" });
 
 Object.assign(TRANSLATIONS.pt, { "Close": "Fechar" });
+
+Object.assign(TRANSLATIONS.pt, { "Note": "Nota" });
+Object.assign(TRANSLATIONS.pt, { "Imported": "Importada", "Delete imported song": "Excluir música importada" });
+Object.assign(TRANSLATIONS.fr, { "Imported": "Importée", "Delete imported song": "Supprimer la chanson importée" });
