@@ -1326,3 +1326,25 @@ Object.assign(TRANSLATIONS.pt, { "Close": "Fechar" });
 Object.assign(TRANSLATIONS.pt, { "Note": "Nota" });
 Object.assign(TRANSLATIONS.pt, { "Imported": "Importada", "Delete imported song": "Excluir música importada" });
 Object.assign(TRANSLATIONS.fr, { "Imported": "Importée", "Delete imported song": "Supprimer la chanson importée" });
+
+Object.assign(TRANSLATIONS.pt, { "Continue where you left off": "Continue de onde parou" });
+Object.assign(TRANSLATIONS.fr, { "Continue where you left off": "Reprenez là où vous vous êtes arrêté" });
+
+Object.assign(TRANSLATIONS.pt, { "All lessons complete": "Todas as aulas concluídas" });
+Object.assign(TRANSLATIONS.fr, { "All lessons complete": "Toutes les leçons terminées" });
+
+
+Object.assign(TRANSLATIONS.pt, {
+  "Microphone access is not available in this browser. Use the secure live site and allow microphone access.": "O acesso ao microfone não está disponível neste navegador. Use o site seguro e permita o acesso ao microfone.",
+  "No microphone response — check permission and try again.": "Sem resposta do microfone — verifique a permissão e tente novamente.",
+  "Microphone permission denied — allow it in your browser, then try again.": "Permissão do microfone negada — permita no navegador e tente novamente.",
+  "No microphone found — connect one and try again.": "Nenhum microfone encontrado — conecte um e tente novamente.",
+  "Microphone unavailable on this device.": "Microfone indisponível neste dispositivo."
+});
+Object.assign(TRANSLATIONS.fr, {
+  "Microphone access is not available in this browser. Use the secure live site and allow microphone access.": "L'accès au micro n'est pas disponible dans ce navigateur. Utilisez le site sécurisé et autorisez le micro.",
+  "No microphone response — check permission and try again.": "Aucune réponse du micro — vérifiez l'autorisation et réessayez.",
+  "Microphone permission denied — allow it in your browser, then try again.": "Autorisation du micro refusée — autorisez-le dans votre navigateur, puis réessayez.",
+  "No microphone found — connect one and try again.": "Aucun micro trouvé — branchez-en un et réessayez.",
+  "Microphone unavailable on this device.": "Micro indisponible sur cet appareil."
+});
