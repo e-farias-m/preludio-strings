@@ -1638,9 +1638,9 @@ function renderSettingsScreen() {
         <div class="settings-section">
           <label class="settings-label">${t('Language')}</label>
           <div class="settings-row" style="flex-wrap:wrap;gap:8px">
-            <button class="btn btn-secondary" data-action="set-lang" data-lang="en">English (Canada)</button>
-            <button class="btn btn-secondary" data-action="set-lang" data-lang="pt">Português (Brasil)</button>
-            <button class="btn btn-secondary" data-action="set-lang" data-lang="fr">Français (Canada)</button>
+            <button class="btn btn-secondary" data-action="set-lang" data-lang="en">${t('English (Canada)')}</button>
+            <button class="btn btn-secondary" data-action="set-lang" data-lang="pt">${t('Português (Brasil)')}</button>
+            <button class="btn btn-secondary" data-action="set-lang" data-lang="fr">${t('Français (Canada)')}</button>
           </div>
         </div>
         <div class="settings-section">

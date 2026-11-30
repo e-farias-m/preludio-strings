@@ -393,6 +393,9 @@ TRANSLATIONS.pt = {
   "Keep the fingers close to the nut and the bow moving smoothly.": "Mantenha os dedos perto da cravelha e o arco deslizando com suavidade.",
   "Keep the pulse even all the way to the final note.": "Mantenha o pulso uniforme até a última nota.",
   "Language": "Idioma",
+  "English (Canada)": "Inglês (Canadá)",
+  "Português (Brasil)": "Português do Brasil",
+  "Français (Canada)": "Francês (Canadá)",
   "Learn": "Aprender",
   "Learn 2 notes to unlock timed drills.": "Aprenda 2 notas para liberar os exercícios cronometrados.",
   "Learn a couple of notes first.": "Aprenda um par de notas primeiro.",
@@ -740,6 +743,9 @@ TRANSLATIONS.pt = {
 // French (Canadian French) translations - starter set
 TRANSLATIONS.fr = {
   "Language": "Langue",
+  "English (Canada)": "Anglais (Canada)",
+  "Português (Brasil)": "Portugais (Brésil)",
+  "Français (Canada)": "Français du Canada",
   "Edit translations": "Modifier les traductions",
   "Switch to PT or FR first.": "Passez d'abord en PT ou FR.",
   "One translation per line: English = Translated. Leave empty to use default.": "Une traduction par ligne : Anglais = Traduit. Laissez vide pour la valeur par défaut.",
