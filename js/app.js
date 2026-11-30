@@ -1636,6 +1636,14 @@ function renderSettingsScreen() {
       </div>
       <div class="settings-body">
         <div class="settings-section">
+          <label class="settings-label">${t('Language')}</label>
+          <div class="settings-row" style="flex-wrap:wrap;gap:8px">
+            <button class="btn btn-secondary" data-action="set-lang" data-lang="en">English (Canada)</button>
+            <button class="btn btn-secondary" data-action="set-lang" data-lang="pt">Português (Brasil)</button>
+            <button class="btn btn-secondary" data-action="set-lang" data-lang="fr">Français (Canada)</button>
+          </div>
+        </div>
+        <div class="settings-section">
           <label class="settings-label">Appearance</label>
           <p class="settings-desc">Switch between the light "paper" theme and the dark theme.</p>
           <button class="btn btn-secondary" data-action="toggle-theme">${getTheme() === 'light' ? t('\u{1F319} Dark theme') : t('\u2600\uFE0F Light theme')}</button>
@@ -3791,6 +3799,11 @@ function handleAction(action, el) {
       render();
       break;
 
+    case 'set-lang': {
+      setLang(el.dataset.lang);
+      render();
+      break;
+    }
     case 'toggle-language': {
       const cur = getLang();
       const next = cur === 'en' ? 'pt' : cur === 'pt' ? 'fr' : 'en';
