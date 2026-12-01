@@ -146,7 +146,7 @@ const Graphics = (() => {
   const CLEF_MELODY_SCALE = 0.8;
 
   // ── STAFF NOTATION ──────────────────────────────────────────────────────
-  function staffSVG({ pos, accidental = null, clef = 'treble', accentColor = 'var(--accent-warm)', width = 130 }) {
+  function staffSVG({ pos, accidental = null, clef = 'treble', accentColor = 'var(--accent-warm)', width = 130, showClef = true }) {
     // Nudged right of centre so the clef on the left has room.
     const noteX = (STAFF_LEFT_X + STAFF_RIGHT_X) / 2 + 13;
     const noteY = yForPos(pos);
@@ -163,11 +163,14 @@ const Graphics = (() => {
     }
 
     // Clef glyph — positioned from the clef's own reference line so the
-    // treble, alto and bass clefs all sit on the right staff line.
-    const clefName = CLEF_GLYPH[clef] ? clef : 'treble';
-    const cmet = CLEF_GLYPH[clefName];
-    svg += clefAt(clefName, CLEF_STAFF_LEFT[clefName],
-      STAFF_SPACE, yForPos(cmet.refPos), lineColor);
+    // treble, alto and bass clefs all sit on the right staff line. Song
+    // screens show a full score with its own clef, so omit it here.
+    if (showClef) {
+      const clefName = CLEF_GLYPH[clef] ? clef : 'treble';
+      const cmet = CLEF_GLYPH[clefName];
+      svg += clefAt(clefName, CLEF_STAFF_LEFT[clefName],
+        STAFF_SPACE, yForPos(cmet.refPos), lineColor);
+    }
 
     // Ledger lines
     ledgerPositions(pos).forEach(p => {
