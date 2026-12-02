@@ -2968,3 +2968,7 @@ main#app:focus { outline: none; }
 .ready-card.done .ready-status { color: var(--success); }
 .ready-screen .first-sound-hero { color: var(--accent-warm); }
 .ready-screen .first-sound-steps { max-width: 520px; }
+
+/* Centred lesson column: grid/flex boxes must not shrink to their contents. */
+.lookup-grid { width: 100%; }
+.quiz-prompt, .quiz-options { width: 100%; max-width: 470px; }
