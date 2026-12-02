@@ -1598,7 +1598,7 @@ function renderSelectScreen() {
       ${savedInst ? `<button class="picker-back" data-action="cancel-instrument-pick">\u2190 ${t('Back to')} ${t(savedInst.shortName)}</button>` : ''}
       ${renderInstrumentGrid()}`;
   } else {
-    headline = t('Ready to play?');
+    headline = '';
     sub = '';
     instrumentArea = renderFocusCard(savedInst);
   }
