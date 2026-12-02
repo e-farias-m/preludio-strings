@@ -1583,6 +1583,7 @@ function renderSelectScreen() {
   const motivationHtml = studentName ? renderStudentCard(studentName) : '';
   const digestHtml = studentName ? renderDigestCard(studentName) : '';
   const badgesHtml = studentName ? renderBadgeShelf() : '';
+  const supportHtml = `<a class="support-card" href="https://ko-fi.com/preludio" target="_blank" rel="noopener noreferrer"><span class="support-card-icon" aria-hidden="true">☕</span><span class="support-card-copy"><strong>${t('Support Preludio (optional)')}</strong><small>${t('Free to use. Tips are voluntary and grant no extra rights.')}</small></span><span class="support-card-arrow" aria-hidden="true">›</span></a>`;
   const reportHtml = studentName
     ? `<button class="btn btn-secondary report-open" data-action="open-report">\u{1F4CB} Progress report</button>`
     : '';
@@ -1621,6 +1622,7 @@ function renderSelectScreen() {
       ${instrumentArea}
       ${badgesHtml}
       ${reportHtml}
+      ${supportHtml}
       <div class="version-badge" data-action="show-analytics" style="cursor:pointer">v2.2.4</div>
     </div>`;
 }
