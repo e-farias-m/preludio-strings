@@ -1362,3 +1362,6 @@ Object.assign(TRANSLATIONS.fr, {
 
 Object.assign(TRANSLATIONS.pt, { "Free to use. Tips are voluntary and grant no extra rights.": "Uso gratuito. Doações são voluntárias e não concedem direitos adicionais.", "Support Preludio (optional)": "Apoie o Preludio (opcional)" });
 Object.assign(TRANSLATIONS.fr, { "Free to use. Tips are voluntary and grant no extra rights.": "Utilisation gratuite. Les dons sont volontaires et n'accordent aucun droit supplémentaire.", "Support Preludio (optional)": "Soutenir Preludio (facultatif)" });
+
+Object.assign(TRANSLATIONS.pt, { "First sounds": "Primeiros sons" });
+Object.assign(TRANSLATIONS.fr, { "First sounds": "Premiers sons" });

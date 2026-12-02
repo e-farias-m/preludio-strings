@@ -67,7 +67,7 @@ return { handleAction, renderCompletePhase, CURRICULUM, APP, IMPORTED_SONGS_KEY,
   buildNoteQuizQueue, buildQuizOptions, buildReviewQuiz, renderQuizPhase,
   getMotivation, addPracticeSeconds, getTotalPracticeSeconds, getCurrentStreak,
   getTotalXp, getLevel, getAvatar, getStats, evaluateBadges, hasBadge, todayKey,
-  endSession, renderStudentCard, renderBadgeShelf, renderSelectScreen, BADGES,
+  endSession, renderStudentCard, renderBadgeShelf, renderSelectScreen, renderSettingsScreen, BADGES,
   canRecord, startRecording, stopRecording, playRecording, cleanupRecording, renderPlayPhase,
   getSkill, recordSkill, noteWeakness, generatePlan, getTodayPlan, markPlanItemDone,
   isPlanComplete, renderPlanCard, getNoteAccuracy, getWeakestNotes, pickWeightedNote,
@@ -1053,8 +1053,8 @@ const violinNotes = violin.lessons.filter(l => !l.type);
   check(fing.includes('1st position'), 'the fingerboard diagram is drawn');
 
   api.getMotivation();
-  check(api.renderSelectScreen().includes('data-action="toggle-theme"'),
-    'the home screen exposes a theme toggle');
+  check(api.renderSettingsScreen().includes('data-action="toggle-theme"'),
+    'the theme toggle lives in settings');
 
   if (saved === undefined) delete store['preludioStringsTheme']; else store['preludioStringsTheme'] = saved;
 }

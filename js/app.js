@@ -1613,9 +1613,9 @@ function renderSelectScreen() {
         <div class="select-sub">${sub}</div>
       </div>
       <div class="select-hero-settings">
-        <button class="theme-toggle" data-action="toggle-language" title="${t('Language')}">${getLang() === 'pt' ? 'PT' : getLang() === 'fr' ? 'FR' : 'EN'}</button>
-        <button class="theme-toggle" data-action="toggle-theme" title="${t('Switch to ' + (getTheme() === 'light' ? 'dark' : 'light') + ' theme')}">${getTheme() === 'light' ? '\u{1F319}' : '\u2600\uFE0F'}</button>
-        <button class="theme-toggle settings-gear" data-action="open-settings" title="${t('Settings')}">\u{2699}\u{FE0F}</button>
+        <button class="icon-btn labeled" data-action="open-practice" aria-label="${t('Practice')}" title="${t('Practice')}">🎯<span class="icon-label">${t('Practice')}</span></button>
+        <button class="icon-btn labeled" data-action="open-first-sound" aria-label="${t('First sounds')}" title="${t('First sounds')}">♪<span class="icon-label">${t('First sounds')}</span></button>
+        <button class="icon-btn labeled" data-action="open-settings" aria-label="${t('Settings')}" title="${t('Settings')}">⚙<span class="icon-label">${t('Settings')}</span></button>
       </div>
       ${motivationHtml}
       ${digestHtml}
