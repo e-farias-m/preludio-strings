@@ -1529,6 +1529,7 @@ button:focus-visible { outline: 2px solid var(--border-focus); outline-offset: 2
   pointer-events: none;
   z-index: 40;
 }
+.support-note { margin-top: 2px; }
 .app-version a {
   color: inherit;
   pointer-events: auto;

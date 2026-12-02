@@ -1359,3 +1359,6 @@ Object.assign(TRANSLATIONS.fr, {
   "No microphone found — connect one and try again.": "Aucun micro trouvé — branchez-en un et réessayez.",
   "Microphone unavailable on this device.": "Micro indisponible sur cet appareil."
 });
+
+Object.assign(TRANSLATIONS.pt, { "Free to use. Tips are voluntary and grant no extra rights.": "Uso gratuito. Doações são voluntárias e não concedem direitos adicionais.", "Support Preludio (optional)": "Apoie o Preludio (opcional)" });
+Object.assign(TRANSLATIONS.fr, { "Free to use. Tips are voluntary and grant no extra rights.": "Utilisation gratuite. Les dons sont volontaires et n'accordent aucun droit supplémentaire.", "Support Preludio (optional)": "Soutenir Preludio (facultatif)" });
