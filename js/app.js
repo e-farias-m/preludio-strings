@@ -1599,7 +1599,7 @@ function renderSelectScreen() {
       ${renderInstrumentGrid()}`;
   } else {
     headline = studentName ? tFill('Ready, {name}?', { name: escapeHtml(studentName) }) : t('Ready to play?');
-    sub = tFill("You're set up on {inst}. Pick up where you left off.", { inst: t(savedInst.shortName) });
+    sub = '';
     instrumentArea = renderFocusCard(savedInst);
   }
 
