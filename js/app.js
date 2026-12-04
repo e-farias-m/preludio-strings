@@ -9,6 +9,7 @@ if (typeof LANG === 'undefined') { var LANG = 'en'; }
 
 // app.js
 // Application state machine and rendering for Preludio Strings.
+const VERSION = '2.2.4';
 // Single delegated click listener drives all interaction via data-action.
 
 const APP = {
@@ -1623,7 +1624,7 @@ function renderSelectScreen() {
       ${badgesHtml}
       ${reportHtml}
       ${supportHtml}
-      <div class="version-badge" data-action="show-analytics" style="cursor:pointer">v2.2.4</div>
+      <div class="version-badge" data-action="show-analytics" style="cursor:pointer">v${VERSION}</div>
     </div>`;
 }
 

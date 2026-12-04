@@ -2348,8 +2348,7 @@ button:focus-visible { outline: 2px solid var(--border-focus); outline-offset: 2
 .report-open {
   display: block;
   width: 100%;
-  max-width: 420px;
-  margin: 20px auto 0;
+  margin: 20px 0 0;
 }
 .report-hero {
   display: flex;
@@ -2785,7 +2784,8 @@ main#app:focus { outline: none; }
 
 /* ── FULL-WIDTH CARD LANGUAGE ──────────────────────────────────────────── */
 .first-sound-cta, .practice-banner, .digest-card, .plan-card,
-.focus-card, .student-card, .report-card, .weak-card, .badges-shelf {
+.focus-card, .student-card, .report-card, .weak-card, .badges-shelf,
+.support-card, .report-open {
   width: 100%; max-width: none; margin-left: 0; margin-right: 0;
 }
 .first-sound-cta, .practice-banner { padding: 14px; border-radius: 16px; }
@@ -2830,21 +2830,8 @@ main#app:focus { outline: none; }
 
 
 /* ── MAP HOME COMPOSITION ──────────────────────────────────────────────── */
-.course-progress { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
-.course-progress-track { flex: 1; height: 7px; border-radius: 99px; background: var(--border); overflow: hidden; }
-.course-progress-fill { height: 100%; border-radius: 99px; background: var(--accent-warm); }
-.course-progress-label { font-size: 13px; font-weight: 700; color: var(--muted); white-space: nowrap; }
-.continue-card {
-  display: flex; align-items: center; gap: 16px;
-  padding: 20px; border-radius: 20px;
-  background: linear-gradient(135deg, var(--accent-warm), var(--accent-cool));
-  color: #fff; margin-bottom: 14px;
-}
-.continue-copy { flex: 1; min-width: 0; }
-.continue-kicker { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .13em; opacity: .8; }
-.continue-title { font-size: 23px; font-weight: 800; letter-spacing: -.01em; }
-.continue-sub { font-size: 12px; opacity: .85; }
-.continue-card .btn { background: #fff; color: var(--accent-warm); border-color: #fff; }
+/* Course progress and continue-card rules live in the UKULELE-STYLE MAP HOME
+   block below; only the stats row is defined here. */
 .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px; }
 .stat-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 14px 10px; text-align: center; }
 .stat-value { font-size: 22px; font-weight: 800; line-height: 1.1; }
@@ -2897,7 +2884,6 @@ main#app:focus { outline: none; }
   font: inherit; font-size: 13px; font-weight: 700; text-align: left; cursor: pointer;
 }
 .report-open:hover { border-color: var(--accent-warm); color: var(--accent-warm); }
-.map-body .report-open { max-width: none; margin-left: 0; margin-right: 0; }
 .tour-link {
   width: 100%; padding: 6px 4px; margin: -10px 0 18px;
   border: 0; background: transparent; color: var(--text-muted);
@@ -2978,8 +2964,8 @@ main#app:focus { outline: none; }
 /* Optional support card on the home screen */
 .support-card {
   display: flex; align-items: center; gap: 12px;
-  width: 100%; max-width: 420px;
-  margin: 14px auto 0; padding: 12px 14px;
+  width: 100%;
+  margin: 14px 0 0; padding: 12px 14px;
   border: 1px solid var(--border); border-radius: var(--r-md);
   background: var(--bg-card); color: var(--text-primary);
   text-decoration: none; text-align: left;
